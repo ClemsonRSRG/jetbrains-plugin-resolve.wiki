@@ -9,5 +9,5 @@
 + Basic file creation   
     Our goal is for users to be able to create RESOLVE files from the intellij menu. We intend for each RESOLVE file type to be denoted by its icon.  
 
-+Stretch goals
++ Stretch goals  
     Other feature we would like to support include the ability to access documentation, resolving references, rename refactoring and safe delete, and similar features. We would also like users to be able to fill in information about a RESOLVE file as part of file creation. For example, a user could specify what concept a Realization file realizes.
